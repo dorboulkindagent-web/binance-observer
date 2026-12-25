@@ -768,9 +768,9 @@
       "closed_at": "2026-11-23T00:28:44.868283+00:00"
     }
   ],
-  "equity": 10100.8,
-  "return_pct": 1.01,
+  "equity": 10100.3,
+  "return_pct": 1.0,
   "mode": "PAPER_ONLY",
   "real_execution": "DISABLED",
-  "updated_at": "2026-12-24T22:13:46.524454+00:00"
+  "updated_at": "2026-12-25T02:40:38.707014+00:00"
 }
