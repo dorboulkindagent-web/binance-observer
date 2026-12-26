@@ -1,5 +1,5 @@
 {
-  "cash": 0.0,
+  "cash": 622.953583526049,
   "positions": {
     "RLUSDUSDT": {
       "symbol": "RLUSDUSDT",
@@ -41,14 +41,14 @@
       "opened_at": "2026-11-19T01:19:22.533558+00:00",
       "mode": "PAPER"
     },
-    "CRCLBUSDT": {
-      "symbol": "CRCLBUSDT",
-      "entry": 48.31,
-      "qty": 23.119474636573266,
-      "stop": 47.63,
-      "target": 49.67,
-      "atr_pct": 0.24,
-      "opened_at": "2026-12-26T02:02:20.315231+00:00",
+    "NOTUSDT": {
+      "symbol": "NOTUSDT",
+      "entry": 0.000304,
+      "qty": 1573115.1099142623,
+      "stop": 0.00029,
+      "target": 0.00033200000000000005,
+      "atr_pct": 1.01,
+      "opened_at": "2026-12-26T08:35:04.746911+00:00",
       "mode": "PAPER"
     }
   },
@@ -780,11 +780,25 @@
       "pnl": -159.4,
       "exit_reason": "STOP",
       "closed_at": "2026-12-26T02:02:20.315231+00:00"
+    },
+    {
+      "symbol": "CRCLBUSDT",
+      "entry": 48.31,
+      "qty": 23.119474636573266,
+      "stop": 47.63,
+      "target": 49.67,
+      "atr_pct": 0.24,
+      "opened_at": "2026-12-26T02:02:20.315231+00:00",
+      "mode": "PAPER",
+      "exit": 47.63,
+      "pnl": -15.72,
+      "exit_reason": "STOP",
+      "closed_at": "2026-12-26T08:35:04.746911+00:00"
     }
   ],
-  "equity": 9921.55,
-  "return_pct": -0.78,
+  "equity": 9902.37,
+  "return_pct": -0.98,
   "mode": "PAPER_ONLY",
   "real_execution": "DISABLED",
-  "updated_at": "2026-12-26T02:02:21.183198+00:00"
+  "updated_at": "2026-12-26T08:35:05.414306+00:00"
 }
