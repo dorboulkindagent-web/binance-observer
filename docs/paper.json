@@ -41,14 +41,14 @@
       "opened_at": "2026-11-19T01:19:22.533558+00:00",
       "mode": "PAPER"
     },
-    "ORCAUSDT": {
-      "symbol": "ORCAUSDT",
-      "entry": 1.193,
-      "qty": 1069.829329207715,
-      "stop": 1.177,
-      "target": 1.225,
-      "atr_pct": 0.65,
-      "opened_at": "2026-11-23T00:28:44.868283+00:00",
+    "CRCLBUSDT": {
+      "symbol": "CRCLBUSDT",
+      "entry": 48.31,
+      "qty": 23.119474636573266,
+      "stop": 47.63,
+      "target": 49.67,
+      "atr_pct": 0.24,
+      "opened_at": "2026-12-26T02:02:20.315231+00:00",
       "mode": "PAPER"
     }
   },
@@ -766,11 +766,25 @@
       "pnl": -29.86,
       "exit_reason": "STOP",
       "closed_at": "2026-11-23T00:28:44.868283+00:00"
+    },
+    {
+      "symbol": "ORCAUSDT",
+      "entry": 1.193,
+      "qty": 1069.829329207715,
+      "stop": 1.177,
+      "target": 1.225,
+      "atr_pct": 0.65,
+      "opened_at": "2026-11-23T00:28:44.868283+00:00",
+      "mode": "PAPER",
+      "exit": 1.044,
+      "pnl": -159.4,
+      "exit_reason": "STOP",
+      "closed_at": "2026-12-26T02:02:20.315231+00:00"
     }
   ],
-  "equity": 10101.12,
-  "return_pct": 1.01,
+  "equity": 9921.55,
+  "return_pct": -0.78,
   "mode": "PAPER_ONLY",
   "real_execution": "DISABLED",
-  "updated_at": "2026-12-25T21:51:04.487085+00:00"
+  "updated_at": "2026-12-26T02:02:21.183198+00:00"
 }
