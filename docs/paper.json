@@ -1,5 +1,5 @@
 {
-  "cash": 740.6949997736142,
+  "cash": 471.5410421093994,
   "positions": {
     "RLUSDUSDT": {
       "symbol": "RLUSDUSDT",
@@ -41,14 +41,14 @@
       "opened_at": "2026-12-27T02:31:42.422541+00:00",
       "mode": "PAPER"
     },
-    "FOGOUSDT": {
-      "symbol": "FOGOUSDT",
-      "entry": 0.00137,
-      "qty": 347744.1313491149,
-      "stop": 0.0013,
-      "target": 0.0015099999999999998,
-      "atr_pct": 1.51,
-      "opened_at": "2026-12-29T09:44:38.027164+00:00",
+    "HYPERUSDT": {
+      "symbol": "HYPERUSDT",
+      "entry": 0.036,
+      "qty": 19647.54342122499,
+      "stop": 0.0348,
+      "target": 0.0384,
+      "atr_pct": 0.65,
+      "opened_at": "2026-12-29T22:52:44.010700+00:00",
       "mode": "PAPER"
     }
   },
@@ -822,11 +822,25 @@
       "pnl": -288.41,
       "exit_reason": "STOP",
       "closed_at": "2026-12-29T09:44:38.027164+00:00"
+    },
+    {
+      "symbol": "FOGOUSDT",
+      "entry": 0.00137,
+      "qty": 347744.1313491149,
+      "stop": 0.0013,
+      "target": 0.0015099999999999998,
+      "atr_pct": 1.51,
+      "opened_at": "2026-12-29T09:44:38.027164+00:00",
+      "mode": "PAPER",
+      "exit": 0.00126,
+      "pnl": -38.25,
+      "exit_reason": "STOP",
+      "closed_at": "2026-12-29T22:52:44.010700+00:00"
     }
   ],
-  "equity": 9578.26,
+  "equity": 9577.82,
   "return_pct": -4.22,
   "mode": "PAPER_ONLY",
   "real_execution": "DISABLED",
-  "updated_at": "2026-12-29T17:36:57.193998+00:00"
+  "updated_at": "2026-12-29T22:52:44.734577+00:00"
 }
