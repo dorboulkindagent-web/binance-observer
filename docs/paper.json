@@ -1,5 +1,5 @@
 {
-  "cash": 944.1165127036854,
+  "cash": 740.6949997736142,
   "positions": {
     "RLUSDUSDT": {
       "symbol": "RLUSDUSDT",
@@ -9,16 +9,6 @@
       "target": 1.020816,
       "atr_pct": 0.01,
       "opened_at": "2026-10-01T02:15:23.617122+00:00",
-      "mode": "PAPER"
-    },
-    "KMNOUSDT": {
-      "symbol": "KMNOUSDT",
-      "entry": 0.03969,
-      "qty": 14144.453213379067,
-      "stop": 0.03798,
-      "target": 0.04311000000000001,
-      "atr_pct": 1.18,
-      "opened_at": "2026-10-17T02:58:31.305987+00:00",
       "mode": "PAPER"
     },
     "SHELLUSDT": {
@@ -49,6 +39,16 @@
       "target": 0.006109999999999999,
       "atr_pct": 3.05,
       "opened_at": "2026-12-27T02:31:42.422541+00:00",
+      "mode": "PAPER"
+    },
+    "FOGOUSDT": {
+      "symbol": "FOGOUSDT",
+      "entry": 0.00137,
+      "qty": 347744.1313491149,
+      "stop": 0.0013,
+      "target": 0.0015099999999999998,
+      "atr_pct": 1.51,
+      "opened_at": "2026-12-29T09:44:38.027164+00:00",
       "mode": "PAPER"
     }
   },
@@ -808,11 +808,25 @@
       "pnl": -22.02,
       "exit_reason": "STOP",
       "closed_at": "2026-12-27T02:31:42.422541+00:00"
+    },
+    {
+      "symbol": "KMNOUSDT",
+      "entry": 0.03969,
+      "qty": 14144.453213379067,
+      "stop": 0.03798,
+      "target": 0.04311000000000001,
+      "atr_pct": 1.18,
+      "opened_at": "2026-10-17T02:58:31.305987+00:00",
+      "mode": "PAPER",
+      "exit": 0.0193,
+      "pnl": -288.41,
+      "exit_reason": "STOP",
+      "closed_at": "2026-12-29T09:44:38.027164+00:00"
     }
   ],
-  "equity": 9906.11,
-  "return_pct": -0.94,
+  "equity": 9617.55,
+  "return_pct": -3.82,
   "mode": "PAPER_ONLY",
   "real_execution": "DISABLED",
-  "updated_at": "2026-12-29T02:11:36.877072+00:00"
+  "updated_at": "2026-12-29T09:44:38.839904+00:00"
 }
