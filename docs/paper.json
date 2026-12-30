@@ -1,5 +1,5 @@
 {
-  "cash": 514.7791681373641,
+  "cash": 326.073647566659,
   "positions": {
     "RLUSDUSDT": {
       "symbol": "RLUSDUSDT",
@@ -41,14 +41,14 @@
       "opened_at": "2026-12-30T03:16:20.431216+00:00",
       "mode": "PAPER"
     },
-    "HOMEUSDT": {
-      "symbol": "HOMEUSDT",
-      "entry": 0.01627,
-      "qty": 6752.9734768118105,
-      "stop": 0.01442,
-      "target": 0.019969999999999998,
-      "atr_pct": 2.7,
-      "opened_at": "2026-12-30T03:16:20.431216+00:00",
+    "MMTUSDT": {
+      "symbol": "MMTUSDT",
+      "entry": 0.1523,
+      "qty": 1834.9670656536828,
+      "stop": 0.1457,
+      "target": 0.16549999999999998,
+      "atr_pct": 0.66,
+      "opened_at": "2026-12-30T23:55:11.029874+00:00",
       "mode": "PAPER"
     }
   },
@@ -864,11 +864,25 @@
       "pnl": -41.26,
       "exit_reason": "STOP",
       "closed_at": "2026-12-30T03:16:20.431216+00:00"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "entry": 0.01627,
+      "qty": 6752.9734768118105,
+      "stop": 0.01442,
+      "target": 0.019969999999999998,
+      "atr_pct": 2.7,
+      "opened_at": "2026-12-30T03:16:20.431216+00:00",
+      "mode": "PAPER",
+      "exit": 0.01344,
+      "pnl": -19.11,
+      "exit_reason": "STOP",
+      "closed_at": "2026-12-30T23:55:11.029874+00:00"
     }
   ],
-  "equity": 9517.77,
-  "return_pct": -4.82,
+  "equity": 9495.41,
+  "return_pct": -5.05,
   "mode": "PAPER_ONLY",
   "real_execution": "DISABLED",
-  "updated_at": "2026-12-30T18:25:11.811474+00:00"
+  "updated_at": "2026-12-30T23:55:11.656495+00:00"
 }
