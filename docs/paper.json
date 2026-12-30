@@ -1,5 +1,5 @@
 {
-  "cash": 471.5410421093994,
+  "cash": 514.7791681373641,
   "positions": {
     "RLUSDUSDT": {
       "symbol": "RLUSDUSDT",
@@ -31,24 +31,24 @@
       "opened_at": "2026-11-19T01:19:22.533558+00:00",
       "mode": "PAPER"
     },
-    "SAHARAUSDT": {
-      "symbol": "SAHARAUSDT",
-      "entry": 0.00463,
-      "qty": 29166.404470302306,
-      "stop": 0.00389,
-      "target": 0.006109999999999999,
-      "atr_pct": 3.05,
-      "opened_at": "2026-12-27T02:31:42.422541+00:00",
+    "JSTUSDT": {
+      "symbol": "JSTUSDT",
+      "entry": 0.18566,
+      "qty": 3364.4837154211586,
+      "stop": 0.18113,
+      "target": 0.19471999999999995,
+      "atr_pct": 0.47,
+      "opened_at": "2026-12-30T03:16:20.431216+00:00",
       "mode": "PAPER"
     },
-    "HYPERUSDT": {
-      "symbol": "HYPERUSDT",
-      "entry": 0.036,
-      "qty": 19647.54342122499,
-      "stop": 0.0348,
-      "target": 0.0384,
-      "atr_pct": 0.65,
-      "opened_at": "2026-12-29T22:52:44.010700+00:00",
+    "HOMEUSDT": {
+      "symbol": "HOMEUSDT",
+      "entry": 0.01627,
+      "qty": 6752.9734768118105,
+      "stop": 0.01442,
+      "target": 0.019969999999999998,
+      "atr_pct": 2.7,
+      "opened_at": "2026-12-30T03:16:20.431216+00:00",
       "mode": "PAPER"
     }
   },
@@ -836,11 +836,39 @@
       "pnl": -38.25,
       "exit_reason": "STOP",
       "closed_at": "2026-12-29T22:52:44.010700+00:00"
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "entry": 0.00463,
+      "qty": 29166.404470302306,
+      "stop": 0.00389,
+      "target": 0.006109999999999999,
+      "atr_pct": 3.05,
+      "opened_at": "2026-12-27T02:31:42.422541+00:00",
+      "mode": "PAPER",
+      "exit": 0.00383,
+      "pnl": -23.33,
+      "exit_reason": "STOP",
+      "closed_at": "2026-12-30T03:16:20.431216+00:00"
+    },
+    {
+      "symbol": "HYPERUSDT",
+      "entry": 0.036,
+      "qty": 19647.54342122499,
+      "stop": 0.0348,
+      "target": 0.0384,
+      "atr_pct": 0.65,
+      "opened_at": "2026-12-29T22:52:44.010700+00:00",
+      "mode": "PAPER",
+      "exit": 0.0339,
+      "pnl": -41.26,
+      "exit_reason": "STOP",
+      "closed_at": "2026-12-30T03:16:20.431216+00:00"
     }
   ],
-  "equity": 9577.82,
-  "return_pct": -4.22,
+  "equity": 9514.36,
+  "return_pct": -4.86,
   "mode": "PAPER_ONLY",
   "real_execution": "DISABLED",
-  "updated_at": "2026-12-29T22:52:44.734577+00:00"
+  "updated_at": "2026-12-30T03:16:21.544598+00:00"
 }
