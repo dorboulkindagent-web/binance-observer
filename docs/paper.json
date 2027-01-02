@@ -1,5 +1,5 @@
 {
-  "cash": 592.0846809979657,
+  "cash": 517.0503980602796,
   "positions": {
     "RLUSDUSDT": {
       "symbol": "RLUSDUSDT",
@@ -39,6 +39,16 @@
       "target": 1.0202244,
       "atr_pct": 0.01,
       "opened_at": "2026-12-31T20:31:19.988312+00:00",
+      "mode": "PAPER"
+    },
+    "ENJUSDT": {
+      "symbol": "ENJUSDT",
+      "entry": 0.02034,
+      "qty": 3689.001127713181,
+      "stop": 0.01713,
+      "target": 0.026760000000000003,
+      "atr_pct": 2.96,
+      "opened_at": "2027-01-02T10:15:04.827568+00:00",
       "mode": "PAPER"
     }
   },
@@ -926,9 +936,9 @@
       "closed_at": "2027-01-02T03:06:21.092892+00:00"
     }
   ],
-  "equity": 9448.59,
-  "return_pct": -5.51,
+  "equity": 9447.88,
+  "return_pct": -5.52,
   "mode": "PAPER_ONLY",
   "real_execution": "DISABLED",
-  "updated_at": "2027-01-02T03:06:21.857459+00:00"
+  "updated_at": "2027-01-02T10:15:05.536657+00:00"
 }
