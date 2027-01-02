@@ -1,5 +1,5 @@
 {
-  "cash": 307.4407139803779,
+  "cash": 592.0846809979657,
   "positions": {
     "RLUSDUSDT": {
       "symbol": "RLUSDUSDT",
@@ -39,16 +39,6 @@
       "target": 1.0202244,
       "atr_pct": 0.01,
       "opened_at": "2026-12-31T20:31:19.988312+00:00",
-      "mode": "PAPER"
-    },
-    "ZECUSDT": {
-      "symbol": "ZECUSDT",
-      "entry": 1046.4,
-      "qty": 0.30035239740169656,
-      "stop": 1005.0,
-      "target": 1129.2000000000003,
-      "atr_pct": 0.93,
-      "opened_at": "2027-01-01T17:17:19.625786+00:00",
       "mode": "PAPER"
     }
   },
@@ -920,11 +910,25 @@
       "pnl": 31.38,
       "exit_reason": "TARGET",
       "closed_at": "2027-01-01T17:17:19.625786+00:00"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "entry": 1046.4,
+      "qty": 0.30035239740169656,
+      "stop": 1005.0,
+      "target": 1129.2000000000003,
+      "atr_pct": 0.93,
+      "opened_at": "2027-01-01T17:17:19.625786+00:00",
+      "mode": "PAPER",
+      "exit": 947.7,
+      "pnl": -29.64,
+      "exit_reason": "STOP",
+      "closed_at": "2027-01-02T03:06:21.092892+00:00"
     }
   ],
-  "equity": 9476.96,
-  "return_pct": -5.23,
+  "equity": 9448.59,
+  "return_pct": -5.51,
   "mode": "PAPER_ONLY",
   "real_execution": "DISABLED",
-  "updated_at": "2027-01-01T22:50:52.576651+00:00"
+  "updated_at": "2027-01-02T03:06:21.857459+00:00"
 }
